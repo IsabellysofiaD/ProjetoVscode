@@ -1,0 +1,39 @@
+* {
+    margin:0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+    font-family: var(--font-family);
+
+}
+
+
+/* Define variaveis CSS globais (custom Properties) */
+
+
+:root{
+    
+    --color-neutral-White:#EFF3F6;
+    --color-neutral-blue:#AFD7EA;
+    --color-neutral-black:#000000;
+    --color-letras-usu:#7C7C7C;
+    --color-letra-prin:#1C247D;
+
+    
+
+
+     /* configuraçao de Fontes */
+
+--font-familly:"inter";
+    --font-familly:"comfortaa";
+    --font-familly:"bold";
+    --font-laguna-1-size: 36px;
+    --font-login-2-size: 24px;
+    --font-usuario-2-size: 20px;
+    --font-perfil-2-size: 24px;
+    --font-headline-2-size:: 400;
+    --font-headline-3-size: 14px;
+}
+a{
+    text-decoration: none;
+}

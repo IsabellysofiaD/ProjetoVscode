@@ -1,0 +1,10 @@
+@import url('./global.css');
+
+main{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50% 0%;
+     background-color: var( --color-neutral-blue);
+ 
+}
